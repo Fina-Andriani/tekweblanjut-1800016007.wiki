@@ -219,3 +219,7 @@ File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan 
 ![40](https://user-images.githubusercontent.com/62319630/78800317-81c71100-79e5-11ea-8903-19fe06ed5b20.PNG)
  Terakhir, mengakses melalui browser dengan alamat localhost/buku-alamat. Danaplikasi Angular yangkita buat  berhasil didistribusikan dalam web seperti gambar dibawah ini
 ![41](https://user-images.githubusercontent.com/62319630/78800324-82f83e00-79e5-11ea-97cd-6bfc93b5a838.PNG)
+
+Berikut adalah cara untuk upload project ke Github
+![42](https://user-images.githubusercontent.com/62319630/78807184-e8e8c380-79ed-11ea-850c-dc379ca72f51.PNG)
+![43](https://user-images.githubusercontent.com/62319630/78807168-e5edd300-79ed-11ea-806d-80fbaf665565.PNG)
