@@ -23,6 +23,7 @@ kemudian membuka file penduduk.module.ts seperti struktur berikut
 ![9](https://user-images.githubusercontent.com/62319630/88450255-df3d7b80-ce77-11ea-9dd5-da6a08f78e7a.JPG)
 
 membuka file penduduk.component.html dengan struktur berikut
+
 ![10](https://user-images.githubusercontent.com/62319630/88450256-dfd61200-ce77-11ea-8a17-c9d964461bbf.JPG)
 
 kemudian ketikan localhost://4200/penduduk pada browser akan tampil seperti ini
